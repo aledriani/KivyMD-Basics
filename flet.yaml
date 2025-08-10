@@ -1,0 +1,27 @@
+app:
+  name: "Calculadora Triangulo"
+  product-name: "Calculadora de Área do Triângulo"
+  product-version: "1.0.0"
+  product-description: "Aplicação para calcular a área de triângulos"
+  icon: "📐"
+  
+build:
+  distpath: "./dist"
+  add-data:
+    - "README.md:."
+  
+android:
+  package-name: "com.calculadora.triangulo"
+  version-code: 1
+  version-name: "1.0.0"
+  min-sdk-version: 21
+  target-sdk-version: 33
+  
+  permissions:
+    - "android.permission.INTERNET"
+    - "android.permission.ACCESS_NETWORK_STATE"
+  
+  features:
+    - "android.hardware.touchscreen"
+    - "android.hardware.screen.portrait"
+    - "android.hardware.screen.landscape"
